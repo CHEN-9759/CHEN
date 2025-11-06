@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>新北市 新莊區 景點介紹</title>
+  <meta name="description" content="精選新北市新莊區五大景點：新莊廟街、中港大排親水步道、新月橋、新莊文化藝術中心、中港里彩繪巷。包含圖片、介紹與遊玩小貼士，適合半日或一日遊規劃。" />
+  <style>
+    :root{--bg:#f7f7f9;--card:#ffffff;--accent:#2b6cb0;--muted:#6b7280}
+    *{box-sizing:border-box}
+    body{font-family:system-ui,-apple-system,'Noto Sans TC','Helvetica Neue',Arial;
+      margin:0;background:var(--bg);color:#111}
+    header{background:linear-gradient(120deg,#1e3a8a 0%, #2b6cb0 60%);color:#fff;padding:28px 20px}
+    .container{max-width:1100px;margin:0 auto;padding:24px}
+    h1{margin:0;font-size:1.6rem}
+    p.lead{margin:8px 0 0;color:rgba(255,255,255,0.9)}
+    nav{margin-top:14px}
+    nav a{color:rgba(255,255,255,0.95);text-decoration:none;margin-right:14px;font-weight:600}
+
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:22px}
+    .card{background:var(--card);border-radius:12px;padding:14px;box-shadow:0 6px 18px rgba(16,24,40,0.06);overflow:hidden}
+    .card img{width:100%;height:180px;object-fit:cover;border-radius:8px}
+    .card h3{margin:12px 0 6px;font-size:1.05rem}
+    .card p{margin:0;color:var(--muted);line-height:1.45}
+    .tags{margin-top:10px;display:flex;gap:8px;flex-wrap:wrap}
+    .tag{background:#eef2ff;color:#1e3a8a;padding:6px 8px;border-radius:999px;font-size:0.85rem}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;text-decoration:none;font-weight:700}
+    .btn-primary{background:var(--accent);color:#fff}
+    .btn-outline{border:1px solid #e5e7eb;color:#374151;background:#fff}
+    footer{padding:24px;text-align:center;color:#6b7280}
+
+    /* hero */
+    .hero{display:flex;gap:18px;align-items:center}
+    .hero .cover{flex:1}
+    .hero .meta{flex:1}
+
+    /* modal */
+    .modal{position:fixed;inset:0;background:rgba(2,6,23,0.6);display:none;align-items:center;justify-content:center;padding:20px}
+    .modal .inner{max-width:900px;width:100%;background:#fff;padding:12px;border-radius:10px}
+    .modal img{width:100%;height:480px;object-fit:cover;border-radius:6px}
+
+    @media (max-width:600px){header{padding:20px} .card img{height:150px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <div class="hero">
+        <div class="cover">
+          <h1>新北市 • 新莊區 景點精選</h1>
+          <p class="lead">五個推薦景點：新莊廟街、中港大排親水步道、新月橋、新莊文化藝術中心、中港里彩繪巷。附上簡短介紹、遊玩小貼士與地圖連結，方便規劃行程。</p>
+        </div>
+        <div class="meta">
+          <nav>
+            <a href="#miao">廟街</a>
+            <a href="#river">親水步道</a>
+            <a href="#bridge">新月橋</a>
+            <a href="#art">文化中心</a>
+            <a href="#mural">彩繪巷</a>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="container" style="padding-top:18px">
+    <section class="grid">
+      <!-- 新莊廟街 -->
+      <article class="card" id="miao">
+        <img src="https://snowhy.tw/wp-content/uploads/20201215145329_33.jpg" alt="新莊廟街">
+        <h3>新莊廟街</h3>
+        <p>位於新莊老街區的廟宇與小吃集中地，附近有慈祐宮、武聖廟等歷史廟宇，白天可走訪古蹟，夜晚則成為美食小吃街。</p>
+        <div class="tags"><span class="tag">歷史</span><span class="tag">小吃</span><span class="tag">夜市</span></div>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/新莊廟街" target="_blank">在地圖上查看</a>
+          <button class="btn btn-outline" onclick="openModal(this)" data-img="https://snowhy.tw/wp-content/uploads/20201215145326_93.jpg">放大圖片</button>
+        </div>
+      </article>
+
+      <!-- 中港大排親水步道 -->
+      <article class="card" id="river">
+        <img src="https://followmii.tw/wp-content/uploads/2020/02/1582035018-b2a2f58f30b2bcbf9d1caf44b35b2e5f.jpg" alt="中港大排親水步道">
+        <h3>中港大排親水步道</h3>
+        <p>昔日排水渠道經整治後綠化為親水步道，適合散步、慢跑與傍晚賞景，被譽為類似「小型河岸綠帶」。</p>
+        <div class="tags"><span class="tag">散步</span><span class="tag">河岸</span><span class="tag">夜景</span></div>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/中港大排親水步道" target="_blank">在地圖上查看</a>
+          <button class="btn btn-outline" onclick="openModal(this)" data-img="https://cdntwrunning.biji.co/600_61e1fb36eb75eb5cd749f3f2f1b9a799.jpg">放大圖片</button>
+        </div>
+      </article>
+
+      <!-- 新月橋 -->
+      <article class="card" id="bridge">
+        <img src="https://journey.tw/wp-content/uploads/20190105034549_32.jpg" alt="新月橋">
+        <h3>新月橋</h3>
+        <p>橫跨河面、連接新莊與板橋的觀景橋，建築設計與夜間燈光裝置很適合拍照與河畔散步。</p>
+        <div class="tags"><span class="tag">打卡</span><span class="tag">夜景</span><span class="tag">河景</span></div>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/新月橋 新莊" target="_blank">在地圖上查看</a>
+          <button class="btn btn-outline" onclick="openModal(this)" data-img="https://i0.wp.com/journey.tw/wp-content/uploads/20190105034549_32.jpg">放大圖片</button>
+        </div>
+      </article>
+
+      <!-- 新莊文化藝術中心 -->
+      <article class="card" id="art">
+        <img src="https://www.xzcac.ntpc.gov.tw/files/file_pool/1/0O129524238128437565/_DSC2184.jpg" alt="新莊文化藝術中心">
+        <h3>新莊文化藝術中心</h3>
+        <p>區內重要藝文場館，常有展覽與演出，適合安排靜態文化行程或在雨天訪客參觀。</p>
+        <div class="tags"><span class="tag">藝文</span><span class="tag">展覽</span><span class="tag">表演</span></div>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/新莊文化藝術中心" target="_blank">在地圖上查看</a>
+          <button class="btn btn-outline" onclick="openModal(this)" data-img="https://museums.moc.gov.tw/Upload/FrontPhoto/1a96c9cc-ca21-4028-b213-6101e63754e4.jpg">放大圖片</button>
+        </div>
+      </article>
+
+      <!-- 中港里彩繪巷 -->
+      <article class="card" id="mural">
+        <img src="https://tcmbdata.culture.tw/api/collection/image/Culture_Place?uid=222430" alt="中港里彩繪巷">
+        <h3>中港里彩繪巷</h3>
+        <p>小巷中的彩繪牆面與社區改造，使原本平凡的防火巷變成適合拍照的生活景點；拜訪時請保持安靜並尊重居民。</p>
+        <div class="tags"><span class="tag">彩繪</span><span class="tag">社區</span><span class="tag">拍照</span></div>
+        <div style="margin-top:12px;display:flex;gap:8px">
+          <a class="btn btn-primary" href="https://www.google.com/maps/search/中港里 彩繪巷 新莊" target="_blank">在地圖上查看</a>
+          <button class="btn btn-outline" onclick="openModal(this)" data-img="https://sshrimptrips.com/wp-content/uploads/2023/12/2-2.jpg">放大圖片</button>
+        </div>
+      </article>
+
+    </section>
+
+    <section style="margin-top:28px">
+      <div class="card">
+        <h3>行程小建議</h3>
+        <p>半日遊：上午可安排文化藝術中心／彩繪巷（光線佳適合拍照），午後到廟街吃小吃，傍晚前往中港大排親水步道或新月橋賞夕陽與夜景。若想深入當地夜生活，可將廟街晚間小吃列為重點。</p>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">&copy; 2025 新莊區景點導覽 • 內容僅供參考，出發前建議查詢官方資訊或營業時間。</div>
+  </footer>
+
+  <!-- Modal for image preview -->
+  <div class="modal" id="modal" onclick="closeModal()">
+    <div class="inner" onclick="event.stopPropagation()">
+      <img id="modalImg" src="" alt="預覽圖片">
+    </div>
+  </div>
+
+  <script>
+    function openModal(btn){
+      var img = btn.getAttribute('data-img');
+      var modal = document.getElementById('modal');
+      var modalImg = document.getElementById('modalImg');
+      modalImg.src = img;
+      modal.style.display = 'flex';
+    }
+    function closeModal(){ document.getElementById('modal').style.display = 'none'; }
+    // smooth scroll for nav
+    document.querySelectorAll('nav a').forEach(a=>{ a.addEventListener('click', e=>{ e.preventDefault(); document.querySelector(a.getAttribute('href')).scrollIntoView({behavior:'smooth'}); }) })
+  </script>
+</body>
+</html>
